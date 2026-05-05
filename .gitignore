@@ -1,0 +1,4 @@
+.venv/
+.easyocr-models/
+captura.png
+__pycache__/
